@@ -9,11 +9,22 @@
       name="description"
       content="Aprenda a montar o PEI (Plano Educacional Individualizado) da avaliação às metas. Para psicólogas, ATs e terapeutas infantis. De R$ [X] por R$ [Y]."
     />
-    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta
+      name="robots"
+      content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
+    />
+    <meta name="googlebot" content="index, follow" />
     <meta name="theme-color" content="#eef6fb" />
     <meta name="author" content="Camila Olegario" />
-    <!-- TROCAR: substitua SEU-DOMINIO.com.br pelo domínio final em todas as ocorrências (canonical, og:url, og:image, twitter:image e JSON-LD) -->
+    <meta name="publisher" content="Lapidar Educação" />
+    <meta name="format-detection" content="telephone=no" />
+    <!-- TROCAR: depois de cadastrar o site no Google Search Console (método "Tag HTML"),
+         tire os sinais de comentário da linha abaixo e cole o código que o Google mostrar. -->
+    <!-- <meta name="google-site-verification" content="COLE-AQUI-O-CODIGO-DO-GOOGLE" /> -->
+    <!-- TROCAR: substitua SEU-DOMINIO.com.br pelo domínio final em todas as ocorrências (canonical, og:url, og:image, twitter:image, JSON-LD, robots.txt e sitemap.xml) -->
     <link rel="canonical" href="https://SEU-DOMINIO.com.br/" />
+    <link rel="alternate" hreflang="pt-BR" href="https://SEU-DOMINIO.com.br/" />
+    <link rel="alternate" hreflang="x-default" href="https://SEU-DOMINIO.com.br/" />
 
     <!-- Open Graph / redes sociais -->
     <!-- TROCAR: preencha os preços [X] e [Y] em og:description, og:image:alt, twitter:description e twitter:image:alt -->
@@ -22,7 +33,7 @@
     <meta property="og:site_name" content="Lapidar Educação" />
     <meta
       property="og:title"
-      content="Descomplicando o PEI: monte um PEI de verdade, da avaliação às metas"
+      content="Curso de PEI no Autismo: monte um PEI de verdade, da avaliação às metas"
     />
     <meta
       property="og:description"
@@ -34,6 +45,11 @@
       property="og:image"
       content="https://SEU-DOMINIO.com.br/img/og-pei.jpg"
     />
+    <meta
+      property="og:image:secure_url"
+      content="https://SEU-DOMINIO.com.br/img/og-pei.jpg"
+    />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta
@@ -43,7 +59,7 @@
     <meta name="twitter:card" content="summary_large_image" />
     <meta
       name="twitter:title"
-      content="Descomplicando o PEI: monte um PEI de verdade, da avaliação às metas"
+      content="Curso de PEI no Autismo: monte um PEI de verdade, da avaliação às metas"
     />
     <meta
       name="twitter:description"
@@ -69,45 +85,210 @@
       fetchpriority="high"
     />
 
-    <!-- TROCAR no JSON-LD abaixo:
+    <!-- Dados estruturados (schema.org) para o Google.
+         TROCAR no JSON-LD abaixo:
          - "price": preço "Por" com ponto decimal (ex.: "97.00");
          - "url" da oferta: link do checkout Kiwify deste curso;
          - "courseWorkload": carga horária total (PT6H = 6 horas);
-         - SEU-DOMINIO.com.br: domínio final. -->
+         - "teaches": ajuste à ementa real;
+         - SEU-DOMINIO.com.br: domínio final.
+         As perguntas do FAQPage precisam ser iguais às do FAQ visível na página:
+         ao mudar uma resposta lá, mude aqui também. Só entram as perguntas já confirmadas. -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "Course",
-        "name": "Descomplicando o PEI (Plano Educacional Individualizado)",
-        "description": "Formação online para montar o PEI (Plano Educacional Individualizado) no autismo: da avaliação às prioridades, objetivos mensuráveis, programas de ensino, registro de dados, PEI na escola e revisão do plano.",
-        "inLanguage": "pt-BR",
-        "url": "https://SEU-DOMINIO.com.br/",
-        "image": "https://SEU-DOMINIO.com.br/img/og-pei.jpg",
-        "provider": {
-          "@type": "Organization",
-          "name": "Lapidar Educação",
-          "url": "https://www.lapidarclinica.com.br/",
-          "sameAs": ["https://www.instagram.com/lapidarclinicamulti/"]
-        },
-        "instructor": {
-          "@type": "Person",
-          "name": "Camila Olegario",
-          "jobTitle": "Psicóloga e neuropsicóloga, especialista em ABA"
-        },
-        "offers": {
-          "@type": "Offer",
-          "price": "0.00",
-          "priceCurrency": "BRL",
-          "availability": "https://schema.org/InStock",
-          "url": "https://pay.kiwify.com.br/TROCAR-LINK-PEI",
-          "category": "Paid"
-        },
-        "hasCourseInstance": {
-          "@type": "CourseInstance",
-          "courseMode": "Online",
-          "courseWorkload": "PT6H",
-          "instructor": { "@type": "Person", "name": "Camila Olegario" }
-        }
+        "@graph": [
+          {
+            "@type": "Organization",
+            "@id": "https://SEU-DOMINIO.com.br/#organizacao",
+            "name": "Lapidar Educação",
+            "legalName": "LAPIDAR CLÍNICA MULTIDISCIPLINAR",
+            "taxID": "63.632.994/0001-89",
+            "url": "https://www.lapidarclinica.com.br/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://SEU-DOMINIO.com.br/img/logo-lapidar.png",
+              "width": 128,
+              "height": 128
+            },
+            "sameAs": [
+              "https://www.instagram.com/lapidarclinicamulti/",
+              "https://www.lapidarclinica.com.br/"
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Senador Canedo",
+              "addressRegion": "GO",
+              "addressCountry": "BR"
+            },
+            "contactPoint": {
+              "@type": "ContactPoint",
+              "telephone": "+55-62-99239-2616",
+              "contactType": "customer service",
+              "availableLanguage": "Portuguese",
+              "url": "https://wa.me/5562992392616"
+            }
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://SEU-DOMINIO.com.br/#site",
+            "url": "https://SEU-DOMINIO.com.br/",
+            "name": "Descomplicando o PEI",
+            "inLanguage": "pt-BR",
+            "publisher": {
+              "@id": "https://SEU-DOMINIO.com.br/#organizacao"
+            }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://SEU-DOMINIO.com.br/#pagina",
+            "url": "https://SEU-DOMINIO.com.br/",
+            "name": "Curso de PEI no Autismo Online | Lapidar Educação",
+            "description": "Aprenda a montar o PEI (Plano Educacional Individualizado) da avaliação às metas. Para psicólogas, ATs e terapeutas infantis.",
+            "inLanguage": "pt-BR",
+            "isPartOf": {
+              "@id": "https://SEU-DOMINIO.com.br/#site"
+            },
+            "about": {
+              "@id": "https://SEU-DOMINIO.com.br/#curso"
+            },
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://SEU-DOMINIO.com.br/img/og-pei.jpg",
+              "width": 1200,
+              "height": 630
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://SEU-DOMINIO.com.br/#camila",
+            "name": "Camila Olegario",
+            "jobTitle": "Psicóloga e neuropsicóloga, especialista em ABA",
+            "worksFor": {
+              "@id": "https://SEU-DOMINIO.com.br/#organizacao"
+            },
+            "image": "https://SEU-DOMINIO.com.br/img/camila-olegario.webp",
+            "knowsAbout": [
+              "Análise do Comportamento Aplicada (ABA)",
+              "VB-MAPP",
+              "Plano Educacional Individualizado (PEI)",
+              "Autismo",
+              "Neuropsicologia"
+            ]
+          },
+          {
+            "@type": "Course",
+            "@id": "https://SEU-DOMINIO.com.br/#curso",
+            "name": "Descomplicando o PEI (Plano Educacional Individualizado)",
+            "alternateName": [
+              "Curso de PEI no Autismo",
+              "Curso de Plano Educacional Individualizado"
+            ],
+            "description": "Formação online para montar o PEI (Plano Educacional Individualizado) no autismo: da avaliação às prioridades, objetivos mensuráveis, programas de ensino, registro de dados, PEI na escola e revisão do plano.",
+            "url": "https://SEU-DOMINIO.com.br/",
+            "image": "https://SEU-DOMINIO.com.br/img/og-pei.jpg",
+            "inLanguage": "pt-BR",
+            "provider": {
+              "@id": "https://SEU-DOMINIO.com.br/#organizacao"
+            },
+            "about": [
+              "Plano Educacional Individualizado",
+              "Autismo",
+              "Transtorno do Espectro Autista (TEA)",
+              "Análise do Comportamento Aplicada (ABA)",
+              "VB-MAPP"
+            ],
+            "teaches": [
+              "O que é o PEI e para que serve, na clínica e na escola",
+              "Como ler os resultados do VB-MAPP e transformar a avaliação em plano",
+              "Como escolher prioridades de intervenção",
+              "Como escrever objetivos claros e mensuráveis",
+              "Procedimentos e programas de ensino",
+              "Registro de dados e acompanhamento da evolução",
+              "PEI na escola: adaptações e parceria com professores e ATs",
+              "Revisão do PEI, reavaliação e devolutiva para a família"
+            ],
+            "audience": {
+              "@type": "EducationalAudience",
+              "educationalRole": "Psicólogas, acompanhantes terapêuticas (ATs), fonoaudiólogas, terapeutas ocupacionais, psicopedagogas, professoras e estudantes"
+            },
+            "educationalCredentialAwarded": "Certificado de conclusão",
+            "isAccessibleForFree": false,
+            "offers": {
+              "@type": "Offer",
+              "price": "0.00",
+              "priceCurrency": "BRL",
+              "availability": "https://schema.org/InStock",
+              "url": "https://pay.kiwify.com.br/TROCAR-LINK-PEI",
+              "category": "Paid"
+            },
+            "hasCourseInstance": {
+              "@type": "CourseInstance",
+              "courseMode": "Online",
+              "courseWorkload": "PT6H",
+              "instructor": {
+                "@id": "https://SEU-DOMINIO.com.br/#camila"
+              }
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://SEU-DOMINIO.com.br/#perguntas",
+            "isPartOf": {
+              "@id": "https://SEU-DOMINIO.com.br/#pagina"
+            },
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Serve para a clínica ou para a escola?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Para as duas. Você aprende a montar o PEI na clínica e a levar as metas para a escola, com adaptações e parceria com professores e ATs."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Preciso ter formação na área?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "O curso é feito para quem atende ou vai atender crianças: profissionais de terapias infantis, da educação e estudantes. Os termos técnicos são explicados com exemplos da rotina clínica."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "O curso me torna analista do comportamento?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Não. É uma capacitação para você montar planos com mais segurança. Ela não substitui pós-graduação, certificação ou supervisão profissional."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Como recebo o acesso?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Logo após a confirmação do pagamento, você recebe por e-mail o login da área de membros. No Pix, a liberação costuma ser em minutos."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Por quanto tempo terei acesso? Tem certificado?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "O acesso é de 1 ano. Você assiste quando e quantas vezes quiser. Ao concluir, você recebe certificado de conclusão."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "E se eu não gostar?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Você tem 7 dias de garantia. Se não for para você, peça o reembolso pela própria Kiwify e recebe 100% do valor de volta."
+                }
+              }
+            ]
+          }
+        ]
       }
     </script>
 
